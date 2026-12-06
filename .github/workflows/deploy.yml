@@ -33,4 +33,7 @@ jobs:
     uses: open-textbook/engine/.github/workflows/reusable-deploy.yml@v1
     with:
       worker: open-textbook-maths
+      # ie and uk resolve :::prove against this manifest, so it has to be part
+      # of the deployment and not just of the repository.
+      copy-into-site: proofs.yaml:proofs.yaml
     secrets: inherit
