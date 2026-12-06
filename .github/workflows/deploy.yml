@@ -30,7 +30,7 @@ jobs:
 
   site:
     needs: manifest
-    uses: open-textbook/engine/.github/workflows/reusable-deploy.yml@dda9c9974fdd2c4a25597ded5d2994b6e2d0cb94
+    uses: open-textbook/engine/.github/workflows/reusable-deploy.yml@32c6e5ba0055d718ebb3de9d6703cc1ecc6bd82d
     secrets:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
