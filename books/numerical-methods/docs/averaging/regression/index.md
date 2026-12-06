@@ -131,7 +131,7 @@ What a small residual does not say:
 The geometry of least squares is the projection of $y$ onto the column space of
 $X$. [§1.3's deeper page](/maths-applied/chapter-1/section-1.3/deeper/what-least-squares-does/)
 uses that projection to solve a linkage, and
-[§9.4 of the Leaving Certificate Applied Mathematics book](/ie-lc-applied-maths/higher/chapter-9/section-9.4/learn/)
+[§9.4 of the Leaving Certificate Applied Mathematics book](https://ie.open-textbook.org/ie-lc-applied-maths/higher/chapter-9/section-9.4/learn/)
 takes up overfitting. Neither is restated here.
 
 The sources are in `sources.yaml`: Trefethen and Bau for the normal equations
