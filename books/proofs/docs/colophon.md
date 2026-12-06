@@ -68,6 +68,6 @@ cover the whole collection.
 
 ## Licence
 
-This book is available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). That covers the text and
+This book is available under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/). That covers the text and
 figures written for this book. Material from the sources listed above
 keeps its own copyright and licence.
