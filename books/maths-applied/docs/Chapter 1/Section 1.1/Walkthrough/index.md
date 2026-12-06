@@ -39,6 +39,8 @@ carrying the hub, and the lower wishbone underneath it.
 
 <img class="corner-photo" src="../../../assets/images/front-corner.jpg" alt="A cutaway front corner: an upper wishbone, a coil-over damper, a yellow upright carrying the hub, a brake disc, and the lower wishbone below">
 
+<p class="corner-photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:A.d.Tramontana_Front_Suspension.jpg">a.d.Tramontana</a>, <a href="https://creativecommons.org/licenses/by-sa/1.0/">CC BY-SA 1.0</a>, via Wikimedia Commons. Cropped.</p>
+
 The parts are painted, which is a display's choice rather than a car's. On a
 real corner they are bare metal and covered in dust. What the paint is good for
 is showing which piece is which, and the shapes above are the shapes the
