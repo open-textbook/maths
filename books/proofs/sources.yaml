@@ -1,0 +1,110 @@
+# Provenance for the proof book.
+#
+# Two different kinds of claim live here and they are not the same claim:
+#
+#   * **Who is examined on a proof.** `proofs.yaml → qualifications` says whether a
+#     proof is in a reader's course. That is a claim about a specification, and it
+#     rests on the documents below.
+#   * **The proof itself.** Where a proof is the standard one it is the standard
+#     one, and no document is cited for the wording because the wording is ours.
+#     What is cited is the claim it justifies.
+#
+# Written for this collection rather than copied from a board document — see
+# `research/` for how the source material is used.
+
+retrieved: 2026-10-12
+
+references:
+  - id: dfe-gcse
+    attribution: true
+    title: "Mathematics: GCSE subject content (November 2013)"
+    ref: DFE-00295-2013
+    url: https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
+    role: >-
+      Primary curriculum for GCSE Mathematics. Geometry and measures G3-G6 state
+      the angle facts a reader is expected to know and use, including the angles
+      of a triangle and the interior angles of a polygon — which is the claim
+      `angles-in-a-triangle` and `angles-in-a-polygon` rest on for their `GCSE`
+      qualification.
+
+  - id: dfe-a-level
+    attribution: true
+    title: "Mathematics: AS and A level content (April 2016)"
+    ref: DFE-00706-2014
+    url: https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
+    role: >-
+      Primary curriculum for A-level Mathematics. Overarching theme OT1 is
+      mathematical argument and proof, so proof is inside the course rather than
+      beside it; sequences and series are where `sum-of-the-first-n-squares`
+      belongs. Its Appendix B is also the list of formulae a reader must recall,
+      which is what makes a proof worth offering at all.
+
+  - id: aqa-8300
+    attribution: true
+    title: "AQA GCSE Mathematics 8300 specification"
+    url: https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300
+    role: >-
+      Board-level confirmation that the angle facts are examined at GCSE and at
+      which tier, for the two geometry proofs.
+
+  - id: aqa-7357
+    attribution: true
+    title: "AQA A-level Mathematics 7357 specification"
+    url: https://www.aqa.org.uk/subjects/mathematics/as-and-a-level/mathematics-7357
+    role: >-
+      Board-level confirmation that proof is assessed at A-level (AO2) and that
+      the sum of the first n squares is not required knowledge — it is offered
+      here as a proof a reader can follow, not as a result to learn.
+
+
+# --------------------------------------------------------------------------- #
+# How the proofs themselves were checked
+# --------------------------------------------------------------------------- #
+#
+# Two checks, because they catch different things. Neither replaces reading a
+# proof, and saying so is the point of writing this down.
+#
+#  1. `tests/test_proof_maths.py` asserts the algebra of every proof that ends in
+#     an identity: the quadratic formula satisfies its equation and is what
+#     completing the square gives; the cosine rule is Pythagoras applied twice and
+#     collapses to Pythagoras at a right angle; the sine rule holds over a thousand
+#     constructed triangles; the two series identities are checked both by SymPy's
+#     summation and term by term; the induction step for the sum of squares holds
+#     and the formula matches the sum for n up to 200; the polygon count and the
+#     trapezium construction are checked arithmetically. It runs in CI.
+#
+#     It cannot tell that a proof has skipped a case, that the prose and the symbols
+#     disagree, or that a result is right for the wrong reason. What it catches is
+#     the class of error that reads perfectly well: a sign, a subscript, a `4ac`
+#     that should be `-4ac`.
+#
+#  2. The **statements** were checked against external sources, because a proof of
+#     the wrong statement is a correct proof of something nobody needed. Wikipedia
+#     was used as a convenient secondary reference for the standard form of each
+#     result, on 2026-10-12:
+#
+#       Pythagorean theorem ........ a^2 + b^2 = c^2, and the rearrangement proof
+#       Quadratic formula .......... x = (-b +- sqrt(b^2 - 4ac)) / 2a, "completing
+#                                    the square" named as the derivation
+#       Law of sines ............... a / sin A = b / sin B = c / sin C
+#       Law of cosines ............. c^2 = a^2 + b^2 - 2ab cos(gamma), the same
+#                                    relation as the page's with the vertices
+#                                    relabelled
+#       Geometric series ........... a / (1 - r) for the infinite sum; the finite
+#                                    sum stated as a(1 - r^(n+1)) / (1 - r)
+#       Arithmetic progression ..... S_n = n/2 [2a + (n-1)d]
+#       Square pyramidal number .... n(n+1)(2n+1)/6
+#       Thales's theorem ........... the angle in a semicircle is a right angle
+#       Trapezoid .................. area = (a + b)/2 * h
+#
+#     **One difference found, and it is a convention rather than an error.** The
+#     finite geometric sum is stated as `a(1 - r^n)/(1 - r)` here and as
+#     `a(1 - r^(n+1))/(1 - r)` on that page: the second sums from `k = 0` to `n`,
+#     which is `n + 1` terms, where this book sums `n` terms. Both are right, the
+#     page says which it is doing, and the form used here is the one the awarding
+#     bodies' own formulae booklets print (`books/a-level-maths/booklet/`), which is
+#     the version a reader will meet in an exam.
+#
+# The five proofs with no algebra to check are named in
+# `tests/test_proof_maths.py::test_the_geometric_proofs_say_what_is_not_machine_checked`
+# so that what is taken on reading is written down rather than assumed.

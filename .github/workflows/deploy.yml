@@ -1,0 +1,80 @@
+name: deploy
+
+# main builds and deploys; a pull request builds only. `workflow_dispatch` runs the
+# same gate by hand. The deploy job is gated on the ref, so no other branch can
+# change what is live.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  manifest:
+    name: proofs manifest is in sync
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check proofs.yaml against the registry
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 scripts/export-proofs.py --check
+
+  build:
+    name: build
+    needs: manifest
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      # The frozen engine interface: `command: all` runs plan, scaffold, booklet,
+      # one pipeline build per book, portal, search, verify and lint, and fails
+      # the job on the first failure.
+      - name: Build with the textbook engine
+        uses: open-textbook/engine@v1
+        with:
+          root: "."
+          command: all
+
+      - name: Upload the built site
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site
+          retention-days: 1
+          if-no-files-found: error
+
+  deploy:
+    name: deploy to production
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: production
+      url: https://maths.open-textbook.org/
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the built site
+        uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: site
+
+      - name: Deploy to Cloudflare
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy

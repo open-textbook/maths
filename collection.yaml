@@ -1,0 +1,62 @@
+# The maths collection.
+#
+# The three books this site publishes: applied modelling, the numerical methods
+# reference and the shared proof book. Individual books declare their own identity
+# in books/<id>/book.yaml, and the build discovers them from there.
+title: Mathematics
+description: >-
+  Free, interactive maths books: applied modelling, numerical methods and the
+  proofs behind the formulas. Read online, with nothing to install.
+# The licence covers the whole collection, so it lives here rather than per book.
+# The reader-facing page `About this book` renders it (see scaffold.colophon_page),
+# and LICENSE holds the legal code.
+licence:
+  name: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+# Production domain: maths.open-textbook.org. Every profile's `site_url`, its
+# canonical links and its sitemap are derived from this, so it must match where
+# the site is actually served from.
+base_url: https://maths.open-textbook.org/
+
+# Theme bundles live in the engine's themes/. Each is a full light and dark
+# palette plus its typography; a book contributes its subject tint on top. The
+# reader's choice is shared across every book and the landing page.
+default_theme: editorial
+# Menu order. Any bundle not listed follows, alphabetically.
+themes:
+  # calm
+  - editorial
+  - clean
+  - harbour
+  - chalk
+  - projector
+  # vivid
+  - neon
+  - phosphor
+  - glass
+  - blueprint
+
+# Set to false to withdraw the theme menu from the landing page while keeping the
+# reader's choice working.
+theme_selector: true
+
+qualifications:
+  # Not a qualification. Proofs are not taught by one course or examined by one
+  # board, and a proof book belongs to no subject — so it needs a group of its own
+  # rather than being filed under one of the courses that links to it.
+  - id: Reference
+    title: Reference
+    note: Material that belongs to more than one course.
+    region: Across the collection
+  # Also not a qualification. A book about modelling belongs to no subject's
+  # syllabus: it is read by anyone interested, at whatever level they come to it.
+  - id: Misc
+    title: Misc
+    note: Material that belongs to no qualification.
+    region: Applied and modelling
+    companion:
+      kicker: Looking for a method?
+      title: Methods, A to Z
+      body: The Numerical Methods book lists every method with the kind of problem it solves and what it costs.
+      link: Open the methods index
+      href: numerical-methods/techniques/

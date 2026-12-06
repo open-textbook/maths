@@ -1,0 +1,13 @@
+analysis: kinematics
+
+# The rack is driven; the four tyre springs are not. Each load compresses its tyre until the
+# gap's spring force balances it, so the four bump poses are outputs, not inputs.
+drivers:
+  - actuator: steer
+    law: {kind: linear, from: -0.020, to: 0.020, steps: 41}
+
+loads:
+  - {site: cp-fr, force: [0, 0, -3000], law: {kind: constant}}
+  - {site: cp-fl, force: [0, 0, -3000], law: {kind: constant}}
+  - {site: cp-rr, force: [0, 0, -3000], law: {kind: constant}}
+  - {site: cp-rl, force: [0, 0, -3000], law: {kind: constant}}

@@ -1,0 +1,948 @@
+{
+  "model": "four-corner-multilink",
+  "abi": "otkd-kernel-2",
+  "solver": "square",
+  "layout": {
+    "sizes": {
+      "q": 91,
+      "g": 316,
+      "t": 5,
+      "out": 91,
+      "jac": 8281,
+      "met": 10,
+      "world": 147,
+      "pts": 147,
+      "axs": 18,
+      "num": 16
+    },
+    "offsets": {
+      "q": 0,
+      "g": 91,
+      "t": 407,
+      "out": 412,
+      "jac": 503,
+      "met": 8784,
+      "world": 8794,
+      "pts": 8941,
+      "axs": 9088,
+      "num": 9106
+    },
+    "slots": 9122
+  },
+  "metrics": [
+    "camber",
+    "toe",
+    "track",
+    "contact",
+    "ic",
+    "rc"
+  ],
+  "points": [
+    "lbj-fl",
+    "lbj-fr",
+    "lcaf-fl",
+    "lcaf-fr",
+    "lcar-fl",
+    "lcar-fr",
+    "lf-bj-rl",
+    "lf-bj-rr",
+    "lf-rl",
+    "lf-rr",
+    "lr-bj-rl",
+    "lr-bj-rr",
+    "lr-rl",
+    "lr-rr",
+    "patch-fl",
+    "patch-fr",
+    "patch-rl",
+    "patch-rr",
+    "rack-l",
+    "rack-origin",
+    "rack-r",
+    "tri-rl",
+    "tri-rr",
+    "tro-fl",
+    "tro-fr",
+    "tro-rl",
+    "tro-rr",
+    "ubj-fl",
+    "ubj-fr",
+    "ucaf-fl",
+    "ucaf-fr",
+    "ucar-fl",
+    "ucar-fr",
+    "uf-bj-rl",
+    "uf-bj-rr",
+    "uf-rl",
+    "uf-rr",
+    "ur-bj-rl",
+    "ur-bj-rr",
+    "ur-rl",
+    "ur-rr",
+    "wc-fl",
+    "wc-fr",
+    "wc-rl",
+    "wc-rr",
+    "wco-fl",
+    "wco-fr",
+    "wco-rl",
+    "wco-rr"
+  ],
+  "axes": [
+    "lca-axis-fl",
+    "lca-axis-fr",
+    "rack-axis",
+    "uca-axis-fl",
+    "uca-axis-fr",
+    "up"
+  ],
+  "numbers": [
+    {
+      "kind": "length",
+      "joint": "toe-fr"
+    },
+    {
+      "kind": "gap",
+      "joint": "contact-fr"
+    },
+    {
+      "kind": "length",
+      "joint": "toe-fl"
+    },
+    {
+      "kind": "gap",
+      "joint": "contact-fl"
+    },
+    {
+      "kind": "length",
+      "joint": "lf-rr"
+    },
+    {
+      "kind": "length",
+      "joint": "lr-rr"
+    },
+    {
+      "kind": "length",
+      "joint": "uf-rr"
+    },
+    {
+      "kind": "length",
+      "joint": "ur-rr"
+    },
+    {
+      "kind": "length",
+      "joint": "toe-rr"
+    },
+    {
+      "kind": "gap",
+      "joint": "contact-rr"
+    },
+    {
+      "kind": "length",
+      "joint": "lf-rl"
+    },
+    {
+      "kind": "length",
+      "joint": "lr-rl"
+    },
+    {
+      "kind": "length",
+      "joint": "uf-rl"
+    },
+    {
+      "kind": "length",
+      "joint": "ur-rl"
+    },
+    {
+      "kind": "length",
+      "joint": "toe-rl"
+    },
+    {
+      "kind": "gap",
+      "joint": "contact-rl"
+    }
+  ],
+  "default_numbers": [
+    0.29748949561287036,
+    0.36,
+    0.29748949561287036,
+    0.36,
+    0.560802995712398,
+    0.560802995712398,
+    0.4816637831516918,
+    0.48259714048054614,
+    0.5142956348249516,
+    0.36,
+    0.560802995712398,
+    0.560802995712398,
+    0.4816637831516918,
+    0.48259714048054614,
+    0.5142956348249516,
+    0.36
+  ],
+  "default_geometry": {
+    "points": {
+      "lbj-fl": [
+        -0.72,
+        1.72,
+        0.1
+      ],
+      "lbj-fr": [
+        0.72,
+        1.72,
+        0.1
+      ],
+      "lcaf-fl": [
+        -0.16,
+        1.84,
+        0.13
+      ],
+      "lcaf-fr": [
+        0.16,
+        1.84,
+        0.13
+      ],
+      "lcar-fl": [
+        -0.16,
+        1.56,
+        0.14
+      ],
+      "lcar-fr": [
+        0.16,
+        1.56,
+        0.14
+      ],
+      "lf-bj-rl": [
+        -0.72,
+        -1.84,
+        0.1
+      ],
+      "lf-bj-rr": [
+        0.72,
+        -1.84,
+        0.1
+      ],
+      "lf-rl": [
+        -0.16,
+        -1.84,
+        0.13
+      ],
+      "lf-rr": [
+        0.16,
+        -1.84,
+        0.13
+      ],
+      "lr-bj-rl": [
+        -0.72,
+        -2.0,
+        0.11
+      ],
+      "lr-bj-rr": [
+        0.72,
+        -2.0,
+        0.11
+      ],
+      "lr-rl": [
+        -0.16,
+        -2.0,
+        0.14
+      ],
+      "lr-rr": [
+        0.16,
+        -2.0,
+        0.14
+      ],
+      "patch-fl": [
+        -0.775,
+        1.7,
+        0.0
+      ],
+      "patch-fr": [
+        0.775,
+        1.7,
+        0.0
+      ],
+      "patch-rl": [
+        -0.775,
+        -1.7,
+        0.0
+      ],
+      "patch-rr": [
+        0.775,
+        -1.7,
+        0.0
+      ],
+      "rack-l": [
+        -0.6,
+        1.56,
+        0.34
+      ],
+      "rack-origin": [
+        0.0,
+        1.56,
+        0.34
+      ],
+      "rack-r": [
+        0.6,
+        1.56,
+        0.34
+      ],
+      "tri-rl": [
+        -0.2,
+        -1.86,
+        0.34
+      ],
+      "tri-rr": [
+        0.2,
+        -1.86,
+        0.34
+      ],
+      "tro-fl": [
+        -0.7,
+        1.84,
+        0.33
+      ],
+      "tro-fr": [
+        0.7,
+        1.84,
+        0.33
+      ],
+      "tro-rl": [
+        -0.7,
+        -1.74,
+        0.33
+      ],
+      "tro-rr": [
+        0.7,
+        -1.74,
+        0.33
+      ],
+      "ubj-fl": [
+        -0.69,
+        1.71,
+        0.6
+      ],
+      "ubj-fr": [
+        0.69,
+        1.71,
+        0.6
+      ],
+      "ucaf-fl": [
+        -0.21,
+        1.82,
+        0.56
+      ],
+      "ucaf-fr": [
+        0.21,
+        1.82,
+        0.56
+      ],
+      "ucar-fl": [
+        -0.21,
+        1.57,
+        0.54
+      ],
+      "ucar-fr": [
+        0.21,
+        1.57,
+        0.54
+      ],
+      "uf-bj-rl": [
+        -0.69,
+        -1.82,
+        0.6
+      ],
+      "uf-bj-rr": [
+        0.69,
+        -1.82,
+        0.6
+      ],
+      "uf-rl": [
+        -0.21,
+        -1.82,
+        0.56
+      ],
+      "uf-rr": [
+        0.21,
+        -1.82,
+        0.56
+      ],
+      "ur-bj-rl": [
+        -0.69,
+        -1.99,
+        0.59
+      ],
+      "ur-bj-rr": [
+        0.69,
+        -1.99,
+        0.59
+      ],
+      "ur-rl": [
+        -0.21,
+        -1.99,
+        0.54
+      ],
+      "ur-rr": [
+        0.21,
+        -1.99,
+        0.54
+      ],
+      "wc-fl": [
+        -0.775,
+        1.7,
+        0.36
+      ],
+      "wc-fr": [
+        0.775,
+        1.7,
+        0.36
+      ],
+      "wc-rl": [
+        -0.775,
+        -1.7,
+        0.36
+      ],
+      "wc-rr": [
+        0.775,
+        -1.7,
+        0.36
+      ],
+      "wco-fl": [
+        -0.885,
+        1.7,
+        0.36
+      ],
+      "wco-fr": [
+        0.885,
+        1.7,
+        0.36
+      ],
+      "wco-rl": [
+        -0.885,
+        -1.7,
+        0.36
+      ],
+      "wco-rr": [
+        0.885,
+        -1.7,
+        0.36
+      ]
+    },
+    "axes": {
+      "lca-axis-fl": [
+        0.0,
+        -0.9993628543297153,
+        0.035691531011775544
+      ],
+      "lca-axis-fr": [
+        0.0,
+        -0.9993628543297153,
+        0.035691531011775544
+      ],
+      "rack-axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "uca-axis-fl": [
+        0.0,
+        -0.9968152785615624,
+        -0.07974522196492499
+      ],
+      "uca-axis-fr": [
+        0.0,
+        -0.9968152785615624,
+        -0.07974522196492499
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "numbers": [
+      0.29748949561287036,
+      0.36,
+      0.29748949561287036,
+      0.36,
+      0.560802995712398,
+      0.560802995712398,
+      0.4816637831516918,
+      0.48259714048054614,
+      0.5142956348249516,
+      0.36,
+      0.560802995712398,
+      0.560802995712398,
+      0.4816637831516918,
+      0.48259714048054614,
+      0.5142956348249516,
+      0.36
+    ]
+  },
+  "rows": [
+    {
+      "name": "lca-fr.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-fr.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-fr.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-fr.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-fr.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fr.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fr.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fr.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fr.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fr.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lower-fr.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lower-fr.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lower-fr.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "upper-fr.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "upper-fr.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "upper-fr.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "toe-fr.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "contact-fr.gap",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-fr.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-fr.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-fr.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-fr.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-fr.rz",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-fl.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-fl.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-fl.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-fl.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-fl.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fl.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fl.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fl.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fl.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-fl.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lower-fl.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lower-fl.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lower-fl.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "upper-fl.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "upper-fl.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "upper-fl.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "toe-fl.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "contact-fl.gap",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-fl.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-fl.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-fl.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-fl.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-fl.rz",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lf-rr.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lr-rr.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uf-rr.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "ur-rr.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "toe-rr.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "contact-rr.gap",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-rr.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-rr.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-rr.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-rr.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-rr.rz",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lf-rl.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lr-rl.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uf-rl.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "ur-rl.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "toe-rl.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "contact-rl.gap",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-rl.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-rl.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-rl.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-rl.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-rl.rz",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "rack-slide.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "rack-slide.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "rack-slide.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "rack-slide.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "rack-slide.rz",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-fr.tz",
+      "unit": "m",
+      "group": "driver"
+    },
+    {
+      "name": "road-fl.tz",
+      "unit": "m",
+      "group": "driver"
+    },
+    {
+      "name": "road-rr.tz",
+      "unit": "m",
+      "group": "driver"
+    },
+    {
+      "name": "road-rl.tz",
+      "unit": "m",
+      "group": "driver"
+    },
+    {
+      "name": "rack-slide.tz",
+      "unit": "m",
+      "group": "driver"
+    },
+    {
+      "name": "up-fr.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "road-fr.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "up-fl.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "road-fl.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "up-rr.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "road-rr.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "up-rl.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "road-rl.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "lca-fr.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "uca-fr.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "lca-fl.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "uca-fl.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "rack.unit",
+      "unit": "",
+      "group": "norm"
+    }
+  ],
+  "drive": [
+    "road-fr",
+    "road-fl",
+    "road-rr",
+    "road-rl",
+    "steer"
+  ],
+  "wasm": "kernel.wasm",
+  "note": ""
+}

@@ -1,0 +1,28 @@
+{
+  // Deployment configuration for maths.open-textbook.org.
+  //
+  // The collection is static files, so the Worker is an asset server with no
+  // script of its own. `compatibility_date` is required by Wrangler and is the
+  // date the runtime behaviour is pinned to; bump it deliberately.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "open-textbook-maths",
+  "compatibility_date": "2026-10-11",
+  // One origin, and only one. `workers_dev` would otherwise serve the collection at
+  // open-textbook-maths.<account>.workers.dev, and `preview_urls` would publish every
+  // version uploaded before promotion — unlisted, but public. Both are closed here so
+  // `wrangler deploy` cannot reopen them by accident.
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    // Assembled by `python -m textbook.portal` plus one build per book profile.
+    "directory": "./site",
+    // Each book ships its own 404; the portal emits one at the root too.
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    {
+      "pattern": "maths.open-textbook.org",
+      "custom_domain": true
+    }
+  ]
+}
