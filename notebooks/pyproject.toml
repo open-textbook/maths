@@ -1,0 +1,32 @@
+[project]
+name = "open-textbook-notebooks"
+version = "0.0.0"
+description = "marimo notebooks for learning the numerical methods and the suspension solver behind the applied books."
+requires-python = ">=3.12"
+dependencies = [
+  "marimo>=0.26",
+  "altair>=5",
+  "polars>=1.0",
+  "numpy>=2",
+  "scipy>=1.11",
+  "sympy>=1.12",
+  "open-textbook-otkd",
+  "wasmtime>=51.0.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-xdist>=3.8"]
+
+[tool.uv.sources]
+open-textbook-otkd = { path = "../solvers/otkd", editable = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/learn"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

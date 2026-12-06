@@ -1,0 +1,379 @@
+{
+  "model": "quarter-car",
+  "abi": "otkd-kernel-2",
+  "solver": "dynamics",
+  "layout": {
+    "sizes": {
+      "q": 28,
+      "g": 109,
+      "t": 0,
+      "out": 28,
+      "jac": 784,
+      "met": 10,
+      "world": 51,
+      "pts": 51,
+      "axs": 9,
+      "num": 4,
+      "v": 28,
+      "acc": 28,
+      "traj": 2828,
+      "trajv": 2828,
+      "ld": 6
+    },
+    "offsets": {
+      "q": 0,
+      "g": 28,
+      "t": 137,
+      "out": 137,
+      "jac": 165,
+      "met": 949,
+      "world": 959,
+      "pts": 1010,
+      "axs": 1061,
+      "num": 1070,
+      "v": 1074,
+      "acc": 1102,
+      "traj": 1130,
+      "trajv": 3958,
+      "ld": 6786
+    },
+    "slots": 6792
+  },
+  "metrics": [
+    "camber",
+    "toe",
+    "track",
+    "contact",
+    "ic",
+    "rc"
+  ],
+  "points": [
+    "chassis-origin",
+    "coil-lower",
+    "coil-top",
+    "com-lca",
+    "com-uca",
+    "com-up",
+    "lbj",
+    "lcaf",
+    "lcar",
+    "patch",
+    "tri",
+    "tro",
+    "ubj",
+    "ucaf",
+    "ucar",
+    "wc",
+    "wco"
+  ],
+  "axes": [
+    "lca-axis",
+    "uca-axis",
+    "up"
+  ],
+  "numbers": [
+    {
+      "kind": "length",
+      "joint": "tie-rod"
+    },
+    {
+      "kind": "length",
+      "joint": "coil"
+    },
+    {
+      "kind": "compliance",
+      "joint": "coil",
+      "component": "length"
+    },
+    {
+      "kind": "gap",
+      "joint": "contact"
+    }
+  ],
+  "default_numbers": [
+    0.3706750598570127,
+    0.4986231041578398,
+    1e-05,
+    0.2
+  ],
+  "default_geometry": {
+    "points": {
+      "chassis-origin": [
+        0.4,
+        0.0,
+        0.3
+      ],
+      "coil-lower": [
+        0.52,
+        0.0,
+        0.155
+      ],
+      "coil-top": [
+        0.34,
+        0.0,
+        0.62
+      ],
+      "com-lca": [
+        0.5,
+        0.0,
+        0.15
+      ],
+      "com-uca": [
+        0.53,
+        0.0,
+        0.48
+      ],
+      "com-up": [
+        0.73,
+        0.0,
+        0.31
+      ],
+      "lbj": [
+        0.72,
+        0.01,
+        0.15
+      ],
+      "lcaf": [
+        0.3,
+        0.12,
+        0.15
+      ],
+      "lcar": [
+        0.3,
+        -0.12,
+        0.16
+      ],
+      "patch": [
+        0.76,
+        0.0,
+        0.12
+      ],
+      "tri": [
+        0.33,
+        0.14,
+        0.3
+      ],
+      "tro": [
+        0.7,
+        0.12,
+        0.31
+      ],
+      "ubj": [
+        0.68,
+        0.0,
+        0.52
+      ],
+      "ucaf": [
+        0.38,
+        0.1,
+        0.48
+      ],
+      "ucar": [
+        0.38,
+        -0.1,
+        0.47
+      ],
+      "wc": [
+        0.76,
+        0.0,
+        0.32
+      ],
+      "wco": [
+        0.86,
+        0.0,
+        0.32
+      ]
+    },
+    "axes": {
+      "lca-axis": [
+        0.0,
+        -0.9991330730802203,
+        0.04163054500334251
+      ],
+      "uca-axis": [
+        0.0,
+        -0.998752338875351,
+        -0.04993761699376754
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "numbers": [
+      0.3706750598570127,
+      0.4986231041578398,
+      1e-05,
+      0.2
+    ]
+  },
+  "rows": [
+    {
+      "name": "heave.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "heave.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "heave.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "heave.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "heave.rz",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-chassis.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-chassis.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-chassis.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-chassis.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-chassis.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-up.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-up.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-up.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-up.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-up.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-up.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "tie-rod.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "coil.length",
+      "unit": "m",
+      "group": "spring"
+    },
+    {
+      "name": "contact.gap",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "chassis.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "lca.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "uca.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "up.unit",
+      "unit": "",
+      "group": "norm"
+    }
+  ],
+  "drive": [],
+  "integration": {
+    "duration": 0.5,
+    "steps": 101,
+    "dt": 0.005
+  },
+  "loads": [
+    {
+      "site": "wc",
+      "force": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "site": "wc",
+      "force": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "wasm": "kernel.wasm",
+  "note": ""
+}

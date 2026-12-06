@@ -1,0 +1,98 @@
+{
+  "bundle": "otkd-bundle-2",
+  "generator": "otkd 26.340.0",
+  "git": "58c7bcd0",
+  "models": {
+    "double-wishbone": {
+      "id": "dw-1dof",
+      "kernel": "kernel.wasm",
+      "payload": "out.js",
+      "sources": {
+        "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+        "geometry.yaml": "403a199ff68a7cb5682e70b06dfcf328036f407255f6b7e76a023f6dad29e466",
+        "study.yaml": "272c86f41dda5679108cb92e4e00fba7ee97a88516a250b73701a7a807c98943",
+        "topology.yaml": "a43179c7945d1f61c8482c52e70d0ff62c6322b9b2a97c254e1b39aa16499a79"
+      }
+    },
+    "double-wishbone-compliant": {
+      "id": "dw-compliant",
+      "kernel": "kernel.wasm",
+      "payload": "out.js",
+      "sources": {
+        "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+        "geometry.yaml": "38e51b60d47a5f03eba06dc3aa50ad2038169bcb95e8a26ff348577c83765ae3",
+        "study.yaml": "6c6402bf8fcacb6d206f72fd9fddafc6dd077c17f72e361bcfcf053bcb6280e3",
+        "topology.yaml": "cc046b47031835d3572524c02b3f5c2767b565947f8ea7b6e1b27effed46c45d"
+      }
+    },
+    "double-wishbone-two-leg": {
+      "id": "dw-two-leg",
+      "kernel": "kernel.wasm",
+      "payload": "out.js",
+      "sources": {
+        "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+        "geometry.yaml": "403a199ff68a7cb5682e70b06dfcf328036f407255f6b7e76a023f6dad29e466",
+        "study.yaml": "53993a0dcbe36954433eb35208c2f289fab10915c05d73c476199f7b016786a7",
+        "topology.yaml": "91645928b3ef32afbc4591d76e815c93e2ed37a838d9a3cc122dd9156c761c45"
+      }
+    },
+    "double-wishbone-ubj": {
+      "id": "dw-ubj",
+      "kernel": "kernel.wasm",
+      "payload": "out.js",
+      "sources": {
+        "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+        "geometry.yaml": "28c245897a1ee67586f70e63c0271ed9155534a5d6834e0afec5c1c49ed46414",
+        "study.yaml": "43c91ac3fa5bf95b0e20c37ffd1c10f79b46ef52d263eca791245fb1747b5862",
+        "topology.yaml": "8e3ed5b9afa8a413bfd38c9f8eb93ad32fbce5248b627ad868032983ecf3852e"
+      }
+    },
+    "four-corner-multilink": {
+      "id": "four-corner-multilink",
+      "kernel": "kernel.wasm",
+      "payload": "out.js",
+      "sources": {
+        "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+        "geometry.yaml": "b2cd7c3bd7a2df42ffba7db9c98e2c096949b29c854104ed21e61222c3457874",
+        "study.yaml": "4fde1f440dd30bb67bf364ea6b2f1eaff5c035f2dd5eac6951774597cbe7320e",
+        "topology.yaml": "e3a9503fbe8b6dee7841a3554226b70a11a4e1aef9de88144322389638e4949b"
+      }
+    },
+    "four-corner-tyre-spring": {
+      "id": "four-corner-tyre-spring",
+      "kernel": "kernel.wasm",
+      "payload": "out.js",
+      "sources": {
+        "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+        "geometry.yaml": "ff0b257b262d20efe514afa4dadc1560cc823b64aa932e81441290ccdb8d4c60",
+        "study.yaml": "344c5902364a57878e35b8123af089858840f155793d872d814a85d109042157",
+        "topology.yaml": "8d46bb1154a4575fd67c6278f2c5962f1e7aa9ae0664fe4d5a2d3325bbec53c5"
+      }
+    },
+    "quarter-car": {
+      "id": "quarter-car",
+      "kernel": "kernel.wasm",
+      "payload": "none (dynamics)",
+      "sources": {
+        "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+        "geometry.yaml": "6c42385c57b26da44421d5e340eac42a00cc05a3deaf339d6d2df9325a6ea389",
+        "study.yaml": "ea9f94b613c02ad4451ec5ee4349f4516c086da72d506d51fabf942b442008bf",
+        "topology.yaml": "b957f7c4595c81d52312916cb3ce5528a59e6dc1f5e25375b33365fb0b27547c"
+      }
+    },
+    "ride-height": {
+      "id": "ride-height",
+      "kernel": "kernel.wasm",
+      "payload": "out.js",
+      "sources": {
+        "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+        "geometry.yaml": "8ef9a231244413f5526c76769f1bb25db7a0b6f5989cb576d9f67915a716145a",
+        "study.yaml": "bdc0f0ca2dd3ab974f910e51a9b521d5b2be1fbac8c02a720b96ab69192cc82a",
+        "topology.yaml": "4581c269df9039f022e6db563d03e6c6808eb16269309929973499333c97fd3e"
+      }
+    }
+  },
+  "python": "3.13.16",
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "version": "26.340.0"
+}

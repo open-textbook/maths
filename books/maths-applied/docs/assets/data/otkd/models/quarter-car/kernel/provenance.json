@@ -1,0 +1,51 @@
+{
+  "abi": "otkd-kernel-2",
+  "generator": "otkd 26.340.0",
+  "layout": {
+    "offsets": {
+      "acc": 1102,
+      "axs": 1061,
+      "g": 28,
+      "jac": 165,
+      "ld": 6786,
+      "met": 949,
+      "num": 1070,
+      "out": 137,
+      "pts": 1010,
+      "q": 0,
+      "t": 137,
+      "traj": 1130,
+      "trajv": 3958,
+      "v": 1074,
+      "world": 959
+    },
+    "sizes": {
+      "acc": 28,
+      "axs": 9,
+      "g": 109,
+      "jac": 784,
+      "ld": 6,
+      "met": 10,
+      "num": 4,
+      "out": 28,
+      "pts": 51,
+      "q": 28,
+      "t": 0,
+      "traj": 2828,
+      "trajv": 2828,
+      "v": 28,
+      "world": 51
+    },
+    "slots": 6792
+  },
+  "model": "quarter-car",
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "sources": {
+    "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+    "geometry.yaml": "6c42385c57b26da44421d5e340eac42a00cc05a3deaf339d6d2df9325a6ea389",
+    "study.yaml": "ea9f94b613c02ad4451ec5ee4349f4516c086da72d506d51fabf942b442008bf",
+    "topology.yaml": "b957f7c4595c81d52312916cb3ce5528a59e6dc1f5e25375b33365fb0b27547c"
+  },
+  "target": "wasm32-unknown-unknown",
+  "wasm_sha256": "b915dd4160daf1adb183ab56df9aa5725fff8917f8c5b3ef9fc58bc4fa0b3e04"
+}

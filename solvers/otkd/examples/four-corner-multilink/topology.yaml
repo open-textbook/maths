@@ -1,0 +1,122 @@
+id: four-corner-multilink
+constraints: ../constraints.yaml
+
+# Four corners on one fixed chassis. The front is a double wishbone with a track
+# rod to a steering rack, so it steers through a full range; the rear is a five-link.
+# Each road is a body on a vertical slide: the car is still and the ground moves.
+
+bodies:
+  chassis: {fixed: true, points: [lcaf-fr, lcar-fr, ucaf-fr, ucar-fr, lcaf-fl, lcar-fl, ucaf-fl, ucar-fl, lf-rr, lr-rr, uf-rr, ur-rr, tri-rr, lf-rl, lr-rl, uf-rl, ur-rl, tri-rl]}
+  up-fr: {points: [lbj-fr, ubj-fr, tro-fr, wc-fr, wco-fr]}
+  road-fr: {points: [patch-fr]}
+  up-fl: {points: [lbj-fl, ubj-fl, tro-fl, wc-fl, wco-fl]}
+  road-fl: {points: [patch-fl]}
+  up-rr: {points: [lf-bj-rr, lr-bj-rr, uf-bj-rr, ur-bj-rr, tro-rr, wc-rr, wco-rr]}
+  road-rr: {points: [patch-rr]}
+  up-rl: {points: [lf-bj-rl, lr-bj-rl, uf-bj-rl, ur-bj-rl, tro-rl, wc-rl, wco-rl]}
+  road-rl: {points: [patch-rl]}
+  lca-fr: {points: []}
+  uca-fr: {points: []}
+  lca-fl: {points: []}
+  uca-fl: {points: []}
+  rack: {points: [rack-l, rack-r, rack-origin]}
+
+roles: {reference: chassis, axle: [wc-fr, wco-fr]}
+
+sites:
+  lcaf-fr: {origin: lcaf-fr}
+  lcar-fr: {origin: lcar-fr}
+  ucaf-fr: {origin: ucaf-fr}
+  ucar-fr: {origin: ucar-fr}
+  lbj-fr: {origin: lbj-fr}
+  ubj-fr: {origin: ubj-fr}
+  tro-fr: {origin: tro-fr}
+  wc-fr: {origin: wc-fr}
+  wco-fr: {origin: wco-fr}
+  lcaf-fl: {origin: lcaf-fl}
+  lcar-fl: {origin: lcar-fl}
+  ucaf-fl: {origin: ucaf-fl}
+  ucar-fl: {origin: ucar-fl}
+  lbj-fl: {origin: lbj-fl}
+  ubj-fl: {origin: ubj-fl}
+  tro-fl: {origin: tro-fl}
+  wc-fl: {origin: wc-fl}
+  wco-fl: {origin: wco-fl}
+  lf-rr: {origin: lf-rr}
+  lr-rr: {origin: lr-rr}
+  uf-rr: {origin: uf-rr}
+  ur-rr: {origin: ur-rr}
+  tri-rr: {origin: tri-rr}
+  lf-bj-rr: {origin: lf-bj-rr}
+  lr-bj-rr: {origin: lr-bj-rr}
+  uf-bj-rr: {origin: uf-bj-rr}
+  ur-bj-rr: {origin: ur-bj-rr}
+  tro-rr: {origin: tro-rr}
+  wc-rr: {origin: wc-rr}
+  wco-rr: {origin: wco-rr}
+  lf-rl: {origin: lf-rl}
+  lr-rl: {origin: lr-rl}
+  uf-rl: {origin: uf-rl}
+  ur-rl: {origin: ur-rl}
+  tri-rl: {origin: tri-rl}
+  lf-bj-rl: {origin: lf-bj-rl}
+  lr-bj-rl: {origin: lr-bj-rl}
+  uf-bj-rl: {origin: uf-bj-rl}
+  ur-bj-rl: {origin: ur-bj-rl}
+  tro-rl: {origin: tro-rl}
+  wc-rl: {origin: wc-rl}
+  wco-rl: {origin: wco-rl}
+  rack-l: {origin: rack-l}
+  rack-r: {origin: rack-r}
+  rack-origin: {origin: rack-origin}
+  lca-axis-fr: {origin: lcaf-fr, z: lca-axis-fr}
+  uca-axis-fr: {origin: ucaf-fr, z: uca-axis-fr}
+  road-fr-slide: {origin: patch-fr, z: up}
+  patch-fr: {origin: patch-fr, z: up}
+  lca-axis-fl: {origin: lcaf-fl, z: lca-axis-fl}
+  uca-axis-fl: {origin: ucaf-fl, z: uca-axis-fl}
+  road-fl-slide: {origin: patch-fl, z: up}
+  patch-fl: {origin: patch-fl, z: up}
+  road-rr-slide: {origin: patch-rr, z: up}
+  patch-rr: {origin: patch-rr, z: up}
+  road-rl-slide: {origin: patch-rl, z: up}
+  patch-rl: {origin: patch-rl, z: up}
+  rack-slide: {origin: rack-origin, z: rack-axis}
+
+joints:
+  - {name: lca-fr, kind: revolute, a: chassis, b: lca-fr, site: lca-axis-fr}
+  - {name: uca-fr, kind: revolute, a: chassis, b: uca-fr, site: uca-axis-fr}
+  - {name: lower-fr, kind: spherical, a: lca-fr, b: up-fr, site: lbj-fr}
+  - {name: upper-fr, kind: spherical, a: uca-fr, b: up-fr, site: ubj-fr}
+  - {name: toe-fr, kind: distance, a: rack, b: up-fr, from: rack-r, to: tro-fr}
+  - {name: contact-fr, kind: plane-gap, a: road-fr, b: up-fr, from: patch-fr, to: wc-fr}
+  - {name: road-fr, kind: prismatic, a: chassis, b: road-fr, site: road-fr-slide}
+  - {name: lca-fl, kind: revolute, a: chassis, b: lca-fl, site: lca-axis-fl}
+  - {name: uca-fl, kind: revolute, a: chassis, b: uca-fl, site: uca-axis-fl}
+  - {name: lower-fl, kind: spherical, a: lca-fl, b: up-fl, site: lbj-fl}
+  - {name: upper-fl, kind: spherical, a: uca-fl, b: up-fl, site: ubj-fl}
+  - {name: toe-fl, kind: distance, a: rack, b: up-fl, from: rack-l, to: tro-fl}
+  - {name: contact-fl, kind: plane-gap, a: road-fl, b: up-fl, from: patch-fl, to: wc-fl}
+  - {name: road-fl, kind: prismatic, a: chassis, b: road-fl, site: road-fl-slide}
+  - {name: lf-rr, kind: distance, a: chassis, b: up-rr, from: lf-rr, to: lf-bj-rr}
+  - {name: lr-rr, kind: distance, a: chassis, b: up-rr, from: lr-rr, to: lr-bj-rr}
+  - {name: uf-rr, kind: distance, a: chassis, b: up-rr, from: uf-rr, to: uf-bj-rr}
+  - {name: ur-rr, kind: distance, a: chassis, b: up-rr, from: ur-rr, to: ur-bj-rr}
+  - {name: toe-rr, kind: distance, a: chassis, b: up-rr, from: tri-rr, to: tro-rr}
+  - {name: contact-rr, kind: plane-gap, a: road-rr, b: up-rr, from: patch-rr, to: wc-rr}
+  - {name: road-rr, kind: prismatic, a: chassis, b: road-rr, site: road-rr-slide}
+  - {name: lf-rl, kind: distance, a: chassis, b: up-rl, from: lf-rl, to: lf-bj-rl}
+  - {name: lr-rl, kind: distance, a: chassis, b: up-rl, from: lr-rl, to: lr-bj-rl}
+  - {name: uf-rl, kind: distance, a: chassis, b: up-rl, from: uf-rl, to: uf-bj-rl}
+  - {name: ur-rl, kind: distance, a: chassis, b: up-rl, from: ur-rl, to: ur-bj-rl}
+  - {name: toe-rl, kind: distance, a: chassis, b: up-rl, from: tri-rl, to: tro-rl}
+  - {name: contact-rl, kind: plane-gap, a: road-rl, b: up-rl, from: patch-rl, to: wc-rl}
+  - {name: road-rl, kind: prismatic, a: chassis, b: road-rl, site: road-rl-slide}
+  - {name: rack-slide, kind: prismatic, a: chassis, b: rack, site: rack-slide}
+
+actuators:
+  - {name: road-fr, joint: road-fr, dof: tz, effort: position}
+  - {name: road-fl, joint: road-fl, dof: tz, effort: position}
+  - {name: road-rr, joint: road-rr, dof: tz, effort: position}
+  - {name: road-rl, joint: road-rl, dof: tz, effort: position}
+  - {name: steer, joint: rack-slide, dof: tz, effort: position}

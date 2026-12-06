@@ -1,0 +1,41 @@
+{
+  "abi": "otkd-kernel-2",
+  "generator": "otkd 26.340.0",
+  "layout": {
+    "offsets": {
+      "axs": 621,
+      "g": 21,
+      "jac": 110,
+      "met": 551,
+      "num": 627,
+      "out": 89,
+      "pts": 591,
+      "q": 0,
+      "t": 88,
+      "world": 561
+    },
+    "sizes": {
+      "axs": 6,
+      "g": 67,
+      "jac": 441,
+      "met": 10,
+      "num": 1,
+      "out": 21,
+      "pts": 30,
+      "q": 21,
+      "t": 1,
+      "world": 30
+    },
+    "slots": 628
+  },
+  "model": "dw-1dof",
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "sources": {
+    "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+    "geometry.yaml": "403a199ff68a7cb5682e70b06dfcf328036f407255f6b7e76a023f6dad29e466",
+    "study.yaml": "272c86f41dda5679108cb92e4e00fba7ee97a88516a250b73701a7a807c98943",
+    "topology.yaml": "a43179c7945d1f61c8482c52e70d0ff62c6322b9b2a97c254e1b39aa16499a79"
+  },
+  "target": "wasm32-unknown-unknown",
+  "wasm_sha256": "8f38e7d2d3020c1c5d007084ee3abf2e2129717e156021c6fd8683ef2de12a2b"
+}

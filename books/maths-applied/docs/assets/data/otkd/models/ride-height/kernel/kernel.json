@@ -1,0 +1,305 @@
+{
+  "model": "ride-height",
+  "abi": "otkd-kernel-2",
+  "solver": "square",
+  "layout": {
+    "sizes": {
+      "q": 28,
+      "g": 92,
+      "t": 1,
+      "out": 28,
+      "jac": 784,
+      "met": 10,
+      "world": 36,
+      "pts": 36,
+      "axs": 9,
+      "num": 2
+    },
+    "offsets": {
+      "q": 0,
+      "g": 28,
+      "t": 120,
+      "out": 121,
+      "jac": 149,
+      "met": 933,
+      "world": 943,
+      "pts": 979,
+      "axs": 1015,
+      "num": 1024
+    },
+    "slots": 1026
+  },
+  "metrics": [
+    "camber",
+    "toe",
+    "track",
+    "contact",
+    "ic",
+    "rc"
+  ],
+  "points": [
+    "lbj",
+    "lcaf",
+    "lcar",
+    "patch",
+    "road-origin",
+    "tri",
+    "tro",
+    "ubj",
+    "ucaf",
+    "ucar",
+    "wc",
+    "wco"
+  ],
+  "axes": [
+    "lca-axis",
+    "uca-axis",
+    "up"
+  ],
+  "numbers": [
+    {
+      "kind": "length",
+      "joint": "tie-rod"
+    },
+    {
+      "kind": "gap",
+      "joint": "contact"
+    }
+  ],
+  "default_numbers": [
+    0.3706750598570127,
+    0.2
+  ],
+  "default_geometry": {
+    "points": {
+      "lbj": [
+        0.72,
+        0.01,
+        0.15
+      ],
+      "lcaf": [
+        0.3,
+        0.12,
+        0.15
+      ],
+      "lcar": [
+        0.3,
+        -0.12,
+        0.16
+      ],
+      "patch": [
+        0.76,
+        0.0,
+        0.12
+      ],
+      "road-origin": [
+        0.0,
+        0.0,
+        0.12
+      ],
+      "tri": [
+        0.33,
+        0.14,
+        0.3
+      ],
+      "tro": [
+        0.7,
+        0.12,
+        0.31
+      ],
+      "ubj": [
+        0.68,
+        0.0,
+        0.52
+      ],
+      "ucaf": [
+        0.38,
+        0.1,
+        0.48
+      ],
+      "ucar": [
+        0.38,
+        -0.1,
+        0.47
+      ],
+      "wc": [
+        0.76,
+        0.0,
+        0.32
+      ],
+      "wco": [
+        0.86,
+        0.0,
+        0.32
+      ]
+    },
+    "axes": {
+      "lca-axis": [
+        0.0,
+        -0.9991330730802203,
+        0.04163054500334251
+      ],
+      "uca-axis": [
+        0.0,
+        -0.998752338875351,
+        -0.04993761699376754
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "numbers": [
+      0.3706750598570127,
+      0.2
+    ]
+  },
+  "rows": [
+    {
+      "name": "lca-chassis.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-chassis.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-chassis.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-chassis.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-chassis.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-chassis.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-up.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-up.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-up.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-up.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-up.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-up.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "tie-rod.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-chassis.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-chassis.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-chassis.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-chassis.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "road-chassis.rz",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "contact.gap",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "road-chassis.tz",
+      "unit": "m",
+      "group": "driver"
+    },
+    {
+      "name": "lca.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "uca.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "up.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "road.unit",
+      "unit": "",
+      "group": "norm"
+    }
+  ],
+  "drive": [
+    "road-height"
+  ],
+  "wasm": "kernel.wasm",
+  "note": ""
+}

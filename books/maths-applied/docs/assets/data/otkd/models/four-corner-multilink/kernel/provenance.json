@@ -1,0 +1,41 @@
+{
+  "abi": "otkd-kernel-2",
+  "generator": "otkd 26.340.0",
+  "layout": {
+    "offsets": {
+      "axs": 9088,
+      "g": 91,
+      "jac": 503,
+      "met": 8784,
+      "num": 9106,
+      "out": 412,
+      "pts": 8941,
+      "q": 0,
+      "t": 407,
+      "world": 8794
+    },
+    "sizes": {
+      "axs": 18,
+      "g": 316,
+      "jac": 8281,
+      "met": 10,
+      "num": 16,
+      "out": 91,
+      "pts": 147,
+      "q": 91,
+      "t": 5,
+      "world": 147
+    },
+    "slots": 9122
+  },
+  "model": "four-corner-multilink",
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "sources": {
+    "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+    "geometry.yaml": "b2cd7c3bd7a2df42ffba7db9c98e2c096949b29c854104ed21e61222c3457874",
+    "study.yaml": "4fde1f440dd30bb67bf364ea6b2f1eaff5c035f2dd5eac6951774597cbe7320e",
+    "topology.yaml": "e3a9503fbe8b6dee7841a3554226b70a11a4e1aef9de88144322389638e4949b"
+  },
+  "target": "wasm32-unknown-unknown",
+  "wasm_sha256": "7f96783a28eb8a91b1179830019eff3d8e1846e794fec7b00794df1be9ae7a33"
+}

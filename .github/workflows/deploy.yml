@@ -1,0 +1,36 @@
+name: deploy
+
+# The build and the deploy are shared: open-textbook/engine owns both, so this
+# repository cannot drift from the other sites. A pull request builds and stops.
+# A push to main builds, then deploys into the production environment.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  manifest:
+    name: proofs manifest is in sync
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check proofs.yaml against the registry
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 scripts/export-proofs.py --check
+
+  site:
+    needs: manifest
+    uses: open-textbook/engine/.github/workflows/reusable-deploy.yml@v1
+    with:
+      worker: open-textbook-maths
+    secrets: inherit

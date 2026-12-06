@@ -1,0 +1,43 @@
+{
+  "abi": "otkd-kernel-2",
+  "generator": "otkd 26.340.0",
+  "layout": {
+    "offsets": {
+      "axs": 4720,
+      "g": 63,
+      "jac": 423,
+      "ld": 4758,
+      "met": 4392,
+      "num": 4738,
+      "out": 360,
+      "pts": 4561,
+      "q": 0,
+      "t": 359,
+      "world": 4402
+    },
+    "sizes": {
+      "axs": 18,
+      "g": 296,
+      "jac": 3969,
+      "ld": 12,
+      "met": 10,
+      "num": 20,
+      "out": 63,
+      "pts": 159,
+      "q": 63,
+      "t": 1,
+      "world": 159
+    },
+    "slots": 4770
+  },
+  "model": "four-corner-tyre-spring",
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "sources": {
+    "constraints.yaml": "fd35357ac45c8d77b9225caa8fc036c42f7d79f1952bf642bd24ca6b25513038",
+    "geometry.yaml": "ff0b257b262d20efe514afa4dadc1560cc823b64aa932e81441290ccdb8d4c60",
+    "study.yaml": "344c5902364a57878e35b8123af089858840f155793d872d814a85d109042157",
+    "topology.yaml": "8d46bb1154a4575fd67c6278f2c5962f1e7aa9ae0664fe4d5a2d3325bbec53c5"
+  },
+  "target": "wasm32-unknown-unknown",
+  "wasm_sha256": "856d96ae04796011407034c43af4fbd313b0390b32ae2f8e2f2fc74b46ccffc2"
+}

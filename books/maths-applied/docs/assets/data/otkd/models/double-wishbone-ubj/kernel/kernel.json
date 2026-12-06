@@ -1,0 +1,287 @@
+{
+  "model": "dw-ubj",
+  "abi": "otkd-kernel-2",
+  "solver": "equilibrium",
+  "layout": {
+    "sizes": {
+      "q": 21,
+      "g": 70,
+      "t": 1,
+      "out": 21,
+      "jac": 441,
+      "met": 10,
+      "world": 30,
+      "pts": 30,
+      "axs": 6,
+      "num": 4,
+      "ld": 6
+    },
+    "offsets": {
+      "q": 0,
+      "g": 21,
+      "t": 91,
+      "out": 92,
+      "jac": 113,
+      "met": 554,
+      "world": 564,
+      "pts": 594,
+      "axs": 624,
+      "num": 630,
+      "ld": 634
+    },
+    "slots": 640
+  },
+  "metrics": [
+    "camber",
+    "toe",
+    "track",
+    "contact",
+    "ic",
+    "rc"
+  ],
+  "points": [
+    "lbj",
+    "lcaf",
+    "lcar",
+    "tri",
+    "tro",
+    "ubj",
+    "ucaf",
+    "ucar",
+    "wc",
+    "wco"
+  ],
+  "axes": [
+    "lca-axis",
+    "uca-axis"
+  ],
+  "numbers": [
+    {
+      "kind": "compliance",
+      "joint": "uca-up",
+      "component": "tx"
+    },
+    {
+      "kind": "compliance",
+      "joint": "uca-up",
+      "component": "ty"
+    },
+    {
+      "kind": "compliance",
+      "joint": "uca-up",
+      "component": "tz"
+    },
+    {
+      "kind": "length",
+      "joint": "tie-rod"
+    }
+  ],
+  "default_numbers": [
+    1e-06,
+    1e-06,
+    1e-06,
+    0.3706750598570127
+  ],
+  "default_geometry": {
+    "points": {
+      "lbj": [
+        0.72,
+        0.01,
+        0.15
+      ],
+      "lcaf": [
+        0.3,
+        0.12,
+        0.15
+      ],
+      "lcar": [
+        0.3,
+        -0.12,
+        0.16
+      ],
+      "tri": [
+        0.33,
+        0.14,
+        0.3
+      ],
+      "tro": [
+        0.7,
+        0.12,
+        0.31
+      ],
+      "ubj": [
+        0.68,
+        0.0,
+        0.52
+      ],
+      "ucaf": [
+        0.38,
+        0.1,
+        0.48
+      ],
+      "ucar": [
+        0.38,
+        -0.1,
+        0.47
+      ],
+      "wc": [
+        0.76,
+        0.0,
+        0.32
+      ],
+      "wco": [
+        0.86,
+        0.0,
+        0.32
+      ]
+    },
+    "axes": {
+      "lca-axis": [
+        0.0,
+        -0.9991330730802203,
+        0.04163054500334251
+      ],
+      "uca-axis": [
+        0.0,
+        -0.998752338875351,
+        -0.04993761699376754
+      ]
+    },
+    "numbers": [
+      1e-06,
+      1e-06,
+      1e-06,
+      0.3706750598570127
+    ]
+  },
+  "rows": [
+    {
+      "name": "lca-ground.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-ground.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-ground.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-ground.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-ground.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-ground.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-ground.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-ground.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-ground.rx",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "uca-ground.ry",
+      "unit": "",
+      "group": "hard"
+    },
+    {
+      "name": "lca-up.tx",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-up.ty",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-up.tz",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "uca-up.tx",
+      "unit": "m",
+      "group": "spring"
+    },
+    {
+      "name": "uca-up.ty",
+      "unit": "m",
+      "group": "spring"
+    },
+    {
+      "name": "uca-up.tz",
+      "unit": "m",
+      "group": "spring"
+    },
+    {
+      "name": "tie-rod.length",
+      "unit": "m",
+      "group": "hard"
+    },
+    {
+      "name": "lca-ground.rz",
+      "unit": "rad",
+      "group": "driver"
+    },
+    {
+      "name": "lca.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "uca.unit",
+      "unit": "",
+      "group": "norm"
+    },
+    {
+      "name": "up.unit",
+      "unit": "",
+      "group": "norm"
+    }
+  ],
+  "drive": [
+    "lca-drive"
+  ],
+  "loads": [
+    {
+      "site": "wc",
+      "force": [
+        0.0,
+        0.0,
+        -3500.0
+      ]
+    },
+    {
+      "site": "wc",
+      "force": [
+        1800.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "wasm": "kernel.wasm",
+  "note": ""
+}

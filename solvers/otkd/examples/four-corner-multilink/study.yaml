@@ -1,0 +1,5 @@
+analysis: kinematics
+
+drivers:
+  - actuator: road-fr
+    law: {kind: linear, from: -0.040, to: 0.040, steps: 41}
