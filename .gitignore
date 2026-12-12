@@ -28,3 +28,6 @@ __marimo__/
 
 # Rust build output
 solvers/target/
+
+# Local clones of source repositories for learning notes (may be private)
+learning/*/sources/
